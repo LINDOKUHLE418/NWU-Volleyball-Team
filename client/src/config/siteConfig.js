@@ -17,21 +17,31 @@ export const siteConfig = {
     { label: 'Join Us', href: '#join' },
   ],
 
-  about: {
+    about: {
     title: 'About Us',
+    tagline: 'More Than a Team, We Are a Community.',
     paragraphs: [
-      'The North-West University Volleyball Team was established in 2025 by a small group of passionate student volleyball enthusiasts. Because they did not have enough resources at first, they joined the staff volleyball team.',
-      'A member of the staff team then helped the students get their own team recognised by the University, and it was approved.',
-      'The team has since grown into a competitive and inclusive community, welcoming players of all skill levels who share a love for the sport.',
-      'We are committed to developing players, participating in tournaments, representing North-West University, and creating opportunities for students who enjoy volleyball.',
+      'The North-West University Volleyball Team was established in 2025 through the passion and determination of students who shared a common love for volleyball. What started as a small group of enthusiastic students developed into an officially recognised university team, thanks to the support and guidance of a staff member who helped the students gain university recognition.',
+      'Since its establishment, the team has continued to grow, bringing together students with different backgrounds, abilities and levels of experience. We believe volleyball is more than just a sport. It is an opportunity to build friendships, develop discipline, encourage teamwork and create lasting university experiences.',
     ],
-    focusAreas: [
-      'Building a strong volleyball community',
-      'Developing players',
-      'Participating in tournaments',
-      'Representing North-West University',
-      'Creating opportunities for students who enjoy volleyball',
+    mission:
+      'Our mission is to create an inclusive and supportive volleyball environment where students can develop their sporting abilities, build confidence, strengthen teamwork and enjoy being part of a university sports community.',
+    vision:
+      'Our vision is to grow into a recognised and competitive university volleyball team that proudly represents North-West University, participates in sporting competitions and inspires more students to become involved in volleyball.',
+    valuesTitle: 'What We Stand For',
+    values: [
+      { title: 'Teamwork', text: 'Building strong relationships through collaboration and mutual support.' },
+      { title: 'Player Development', text: 'Encouraging students to improve their volleyball abilities and confidence.' },
+      { title: 'Inclusivity', text: 'Welcoming students of different skill levels and backgrounds.' },
+      { title: 'Competition', text: 'Creating opportunities to participate in tournaments and sporting events.' },
+      { title: 'University Pride', text: 'Representing North-West University with commitment and sportsmanship.' },
     ],
+    closingTitle: 'Be Part of Our Journey',
+    closingParagraphs: [
+      'Whether you are an experienced volleyball player or someone interested in learning the sport, there is an opportunity to become part of our community.',
+      'Join us as we continue growing, developing our players and building a stronger volleyball culture at North-West University.',
+    ],
+    motto: 'One Team. One Community. One Passion.',
   },
 
   // Team photos: put images in client/public/images/team/ and list them here.
@@ -39,20 +49,20 @@ export const siteConfig = {
   
   teamPhotos: [
   
-    { src: '/images/team/team10.JPG' },
-  { src: '/images/team/team11.JPG' },
-  { src: '/images/team/team12.JPG' },
-  { src: '/images/team/team13.JPG' },
-  { src: '/images/team/team14.JPG' },
-  { src: '/images/team/team15.JPG' },
+    { src: '/images/team/team10.JPG', caption: 'Our first under 19 team tournament' },
+  { src: '/images/team/team11.JPG', caption: 'Team bonding after a tournament' },
+  { src: '/images/team/team12.JPG' , caption: 'Celebrating a win at the regional tournament' },
+  { src: '/images/team/team13.JPG' , caption: 'Team bonding session' },
+  { src: '/images/team/team14.JPG', caption: 'Team bonding session' },
+  { src: '/images/team/team15.JPG', caption:  'Trophies' },
   { src: '/images/team/team16.JPG' },
   { src: '/images/team/team17.JPG' },
   { src: '/images/team/team18.JPG' },
   { src: '/images/team/team19.JPG' },
-  { src: '/images/team/team2.jpg' },
-  { src: '/images/team/team20.jpg' },
-  { src: '/images/team/team21.jpg' },
-  { src: '/images/team/team23.jpg' },
+  { src: '/images/team/team2.jpg' , caption: 'First photo shoot as a professional team' },
+  { src: '/images/team/team20.jpg' , caption: 'Tournament at Emeris ' },
+  { src: '/images/team/team21.jpg' , caption: 'Tournament at Emeris ' },
+  { src: '/images/team/team23.jpg' , caption: 'Tournament at Emeris ' },
   { src: '/images/team/team24.jpg' },
   { src: '/images/team/team25.JPG' },
   { src: '/images/team/team26.JPG' },
@@ -73,7 +83,25 @@ export const siteConfig = {
   { src: '/images/team/team9.JPG' },
 ],
   
-
+  chat: {
+    positions: [
+      'Setter',
+      'Outside Hitter',
+      'Opposite Hitter',
+      'Middle Blocker',
+      'Libero',
+      'Not sure yet',
+    ],
+    experienceLevels: ['Beginner', 'Intermediate', 'Advanced'],
+    info: {
+      whoCanJoin: 'NWU Students',
+      howToJoin: 'Chat with us here and submit your details, then join our WhatsApp group.',
+      practiceLocation: 'RAG FARM',
+      practiceTimes: '16:00 - 18:00 on Mondays Till Thursdays',
+      tournaments: 'Sedibeng, Emeris, NWU, and more',
+      contact: '0617659354',
+    },
+  },
 
 };
 

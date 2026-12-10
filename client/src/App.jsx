@@ -2,7 +2,9 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Team from './components/Team';
+import JoinSection from './components/JoinSection';
 import Footer from './components/Footer';
+import ChatWidget from './components/ChatWidget';
 
 export default function App() {
   return (
@@ -12,12 +14,10 @@ export default function App() {
         <Hero />
         <About />
         <Team />
-        <section id="join" className="bg-slate-950 px-4 py-20 text-center">
-          <h2 className="text-3xl font-bold">Join Us</h2>
-          <p className="mt-4 text-slate-400">Coming next.</p>
-        </section>
+        <JoinSection />
       </main>
       <Footer />
+      <ChatWidget />
     </div>
   );
 }
