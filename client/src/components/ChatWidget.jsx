@@ -5,6 +5,23 @@ import { siteConfig, isRealLink } from '../config/siteConfig';
 const btn =
   'rounded-full border border-sky-400 px-4 py-2 text-sm text-sky-300 hover:bg-sky-500 hover:text-white transition';
 
+function ChatIcon({ className = 'h-8 w-8' }) {
+  return (
+    <svg viewBox="0 0 64 64" className={className} aria-hidden="true">
+      {/* speech bubble */}
+      <path
+        d="M10 12h44a6 6 0 0 1 6 6v22a6 6 0 0 1-6 6H30l-12 10v-10h-8a6 6 0 0 1-6-6V18a6 6 0 0 1 6-6z"
+        fill="#ffffff"
+      />
+      {/* volleyball */}
+      <circle cx="32" cy="29" r="12" fill="#fde047" stroke="#0369a1" strokeWidth="2" />
+      <path d="M32 17c-4 5-4 19 0 24" fill="none" stroke="#0369a1" strokeWidth="2" />
+      <path d="M21 24c7 1 16 5 21 13" fill="none" stroke="#0369a1" strokeWidth="2" />
+      <path d="M43 22c-7 0-15 4-19 12" fill="none" stroke="#0369a1" strokeWidth="2" />
+    </svg>
+  );
+}
+
 export default function ChatWidget() {
   const [open, setOpen] = useState(false);
   const [text, setText] = useState('');
@@ -26,13 +43,24 @@ export default function ChatWidget() {
 
   return (
     <>
+      {!open && (
+        <div className="fixed bottom-8 right-24 z-40 hidden rounded-full bg-white px-4 py-2 text-sm font-medium text-slate-800 shadow-lg sm:block">
+          Chat with us 👋
+        </div>
+      )}
+
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
         aria-label={open ? 'Close chat' : 'Open chat'}
-        className="fixed bottom-5 right-5 z-50 flex h-14 w-14 items-center justify-center rounded-full bg-sky-500 text-2xl shadow-lg transition hover:bg-sky-400"
+        className="group fixed bottom-5 right-5 z-50 flex h-16 w-16 items-center justify-center rounded-full bg-sky-500 shadow-xl transition hover:scale-110 hover:bg-sky-400"
       >
-        {open ? '✕' : '💬'}
+        {!open && (
+          <span className="absolute inset-0 animate-ping rounded-full bg-sky-400 opacity-30" />
+        )}
+        <span className="relative">
+          {open ? <span className="text-2xl text-white">✕</span> : <ChatIcon />}
+        </span>
       </button>
 
       {open && (
